@@ -1,0 +1,30 @@
+{
+  "module": "general",
+  "category": "standard_intake",
+  "questions": [
+    {
+      "field": "chief_complaint",
+      "hi": "Aapko aaj kya pareshani ya takleef ho rahi hai?",
+      "en": "What is the main health problem you are experiencing today?",
+      "options": ["Pet me dard / Abdominal Pain", "Sir dard / Headache", "Bukhar / Fever", "Khasi-Jukham / Cough", "Seene me dard / Chest Pain", "Other"]
+    },
+    {
+      "field": "past_medical_history",
+      "hi": "Kya aapko pehle se koi bimari hai jaise Diabetes, BP, ya Asthma?",
+      "en": "Do you have any pre-existing conditions like Diabetes, Hypertension, or Asthma?",
+      "options": ["Diabetes", "High BP", "Asthma / Saans ki bimari", "Thyroid", "None / Kuch nahi"]
+    },
+    {
+      "field": "medications",
+      "hi": "Kya aap abhi koi regular dawai le rahe hain?",
+      "en": "Are you currently taking any regular medications?",
+      "options": ["Yes (regular medicines)", "No medicines"]
+    },
+    {
+      "field": "allergies",
+      "hi": "Kya aapko kisi dawai ya khane se koi allergy hai?",
+      "en": "Do you have any known allergies to medicines or food?",
+      "options": ["No known allergies", "Penicillin allergy", "Sulfa allergy", "Food allergy"]
+    }
+  ]
+}

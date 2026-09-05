@@ -1,0 +1,25 @@
+{
+  "symptom": "abdominal_pain",
+  "category": "gastrointestinal",
+  "required_fields": ["onset", "duration", "pattern", "location", "aggravating_factors", "associated_symptoms"],
+  "question_templates": [
+    {
+      "field": "duration",
+      "hi": "Ye pet ka dard kitne dino ya ghanto se ho raha hai?",
+      "en": "Since when have you been experiencing this abdominal pain?",
+      "options": ["1-2 din se", "1 hafte se", "10 din ya usse zyada", "Mahino se"]
+    },
+    {
+      "field": "pattern",
+      "hi": "Kya dard lagatar rehta hai ya ruk ruk kar aata hai?",
+      "en": "Is the pain constant or does it come and go (intermittent)?",
+      "options": ["Lagatar / Constant", "Ruk-ruk kar / Intermittent", "Khana khane ke baad zyada"]
+    },
+    {
+      "field": "associated_symptoms",
+      "hi": "Kya ulti, loose motion, gas, ya bukhar bhi hai?",
+      "en": "Do you also have vomiting, loose motions, gas/bloating, or fever?",
+      "options": ["Vomiting / Ulti", "Loose Motion / Dast", "Gas & Bloating", "Bukhar / Fever", "None"]
+    }
+  ]
+}

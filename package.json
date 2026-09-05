@@ -1,0 +1,30 @@
+{
+  "name": "medikiosk-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MediKiosk: AI-Powered Clinical History Taking & Intake Platform for Indian OPDs & AYUSH",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:kiosk": "npm --workspace=apps/patient-kiosk run dev",
+    "dev:doctor": "npm --workspace=apps/doctor-dashboard run dev",
+    "dev:backend": "cd backend && uvicorn app.main:app --reload --port 8000",
+    "build": "npm run build --workspaces",
+    "seed": "python scripts/seed_db.py",
+    "ingest:rag": "python scripts/ingest_rag.py",
+    "demo": "python scripts/create_demo_patient.py",
+    "test:backend": "cd backend && pytest"
+  },
+  "keywords": [
+    "healthtech",
+    "clinical-intake",
+    "rag",
+    "fastapi",
+    "nextjs",
+    "ayush",
+    "abdm"
+  ],
+  "author": "MediKiosk Team",
+  "license": "MIT"
+}

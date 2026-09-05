@@ -1,0 +1,63 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: medikiosk-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: medikiosk
+      POSTGRES_PASSWORD: medikiosk_pass
+      POSTGRES_DB: medikiosk_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: ../infra/docker/Dockerfile.backend
+    container_name: medikiosk-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql://medikiosk:medikiosk_pass@postgres:5432/medikiosk_db
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+    volumes:
+      - ./backend:/app
+      - ./knowledge:/knowledge
+      - ./data:/data
+
+  patient-kiosk:
+    build:
+      context: ./apps/patient-kiosk
+      dockerfile: ../../infra/docker/Dockerfile.frontend
+    container_name: medikiosk-patient-kiosk
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000/api/v1
+    depends_on:
+      - backend
+
+  doctor-dashboard:
+    build:
+      context: ./apps/doctor-dashboard
+      dockerfile: ../../infra/docker/Dockerfile.frontend
+    container_name: medikiosk-doctor-dashboard
+    restart: unless-stopped
+    ports:
+      - "3001:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000/api/v1
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

@@ -1,0 +1,32 @@
+{
+  "red_flag_rules": [
+    {
+      "id": "RF-01",
+      "name": "Acute Chest Pain / MI Suspicion",
+      "keywords": ["chest pain", "seene me dard", "left arm pain", "heavy chest", "crushing pain"],
+      "action": "immediate_triage_escalation",
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "RF-02",
+      "name": "Acute Dyspnea / Respiratory Distress",
+      "keywords": ["difficulty breathing", "saans lene me takleef", "breathlessness", "cannot breathe", "stridor"],
+      "action": "immediate_triage_escalation",
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "RF-03",
+      "name": "Neurological Deficit / Stroke FAST",
+      "keywords": ["paralysis", "face drooping", "speech slurred", "weakness one side", "sudden blackout", "unconscious"],
+      "action": "immediate_triage_escalation",
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "RF-04",
+      "name": "Severe Bleeding / Shock",
+      "keywords": ["heavy bleeding", "khoon ki ulti", "blood vomiting", "black stool severe"],
+      "action": "immediate_triage_escalation",
+      "severity": "HIGH"
+    }
+  ]
+}

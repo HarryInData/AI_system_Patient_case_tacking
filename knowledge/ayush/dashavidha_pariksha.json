@@ -1,0 +1,30 @@
+{
+  "module": "ayush",
+  "name": "Dashavidha_Pariksha",
+  "categories": [
+    {
+      "field": "prakriti",
+      "hi": "Aapka sharirik prakriti swabhav kaisa hai (Vata, Pitta, Kapha)?",
+      "en": "What is your physical constitution/temperament (Vata, Pitta, Kapha)?",
+      "options": ["Vata (Thin, light sleeper, dry skin)", "Pitta (Medium build, prone to heat/acidity)", "Kapha (Heavy build, calm, slow digestion)"]
+    },
+    {
+      "field": "agni",
+      "hi": "Aapki bhookh aur pachan shakti (Agni) kaisi hai?",
+      "en": "How is your digestive fire / appetite (Agni)?",
+      "options": ["Tikshnagni (Very strong/quick)", "Mandagni (Slow digestion/heaviness)", "Vishamagni (Irregular)", "Samagni (Normal/Balanced)"]
+    },
+    {
+      "field": "koshtha",
+      "hi": "Pet saaf hone (Bowel movements) ki sthiti kaisi hai?",
+      "en": "How is your bowel habit (Koshtha)?",
+      "options": ["Mridu (Easy/Soft)", "Krura (Hard/Constipated)", "Madhyama (Regular/Normal)"]
+    },
+    {
+      "field": "ahara_vihara",
+      "hi": "Aapka aahar (diet) aur dincharya (lifestyle) kaisa rehta hai?",
+      "en": "What are your usual dietary habits and daily routine?",
+      "options": ["Spicy / Fried food often", "Irregular meal times", "Late night sleep", "Balanced home food"]
+    }
+  ]
+}

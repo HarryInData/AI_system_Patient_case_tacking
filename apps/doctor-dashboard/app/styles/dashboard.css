@@ -1,0 +1,129 @@
+:root {
+  --primary-doc: #0f766e;
+  --primary-hover: #115e59;
+  --bg-doc: #f1f5f9;
+  --card-bg: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --badge-patient: #dbeafe;
+  --badge-doc: #dcfce7;
+  --badge-flag: #fee2e2;
+  --border: #cbd5e1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg-doc);
+  color: var(--text-main);
+}
+
+.doc-layout {
+  display: flex;
+  height: 100vh;
+}
+
+.doc-sidebar {
+  width: 320px;
+  background: #ffffff;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: #f8fafc;
+}
+
+.patient-list {
+  flex: 1;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.patient-item {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.patient-item:hover, .patient-item.active {
+  background: #f0fdfa;
+  border-left: 4px solid var(--primary-doc);
+}
+
+.doc-main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 2rem;
+}
+
+.case-card {
+  background: var(--card-bg);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  border: 1px solid var(--border);
+}
+
+.provenance-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 4px;
+  margin-left: 0.5rem;
+}
+
+.badge-reported {
+  background: var(--badge-patient);
+  color: #1e40af;
+}
+
+.badge-ocr {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge-confirmed {
+  background: var(--badge-doc);
+  color: #166534;
+}
+
+.alert-box {
+  background: var(--badge-flag);
+  border: 1px solid #f87171;
+  color: #991b1b;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.doc-btn {
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-sign {
+  background: var(--primary-doc);
+  color: #ffffff;
+}
+
+.btn-sign:hover {
+  background: var(--primary-hover);
+}
